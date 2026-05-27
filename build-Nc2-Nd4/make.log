@@ -1,0 +1,759 @@
+Making all in Grid
+make[1]: Entering directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/Grid'
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+cp version-cache Version.h
+make  all-am
+make[2]: Entering directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/Grid'
+  CXX      serialisation/Hdf5IO.o
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+  CXX      util/version.o
+  CXX      util/Init.o
+  CXX      util/FlightRecorder.o
+  CXX      qcd/gparity/GparityFlavour.o
+  CXX      qcd/utils/SpaceTimeGrid.o
+  CXX      qcd/spin/Gamma.o
+  CXX      qcd/action/gauge/Gauge.o
+  CXX      qcd/action/fermion/deprecated/Lebesgue.o
+  CXX      qcd/action/fermion/instantiation/StaggeredKernelsInstantiation.o
+  CXX      qcd/action/fermion/instantiation/WilsonKernelsInstantiation.o
+  CXX      qcd/action/fermion/instantiation/WilsonFermionInstantiation.o
+  CXX      qcd/action/fermion/instantiation/ImprovedStaggeredFermion5DInstantiation.o
+  CXX      qcd/action/fermion/instantiation/WilsonFermion5DInstantiation.o
+  CXX      qcd/action/fermion/instantiation/NaiveStaggeredFermionInstantiation.o
+  CXX      qcd/action/fermion/instantiation/ImprovedStaggeredFermionInstantiation.o
+  CXX      qcd/modules/Modules.o
+  CXX      qcd/action/fermion/instantiation/WilsonKernelsInstantiationAsm.o
+  CXX      allocator/MemoryManager.o
+  CXX      allocator/MemoryStats.o
+  CXX      allocator/MemoryManagerCache.o
+  CXX      allocator/MemoryManagerShared.o
+  CXX      pugixml/pugixml.o
+  CXX      threads/Accelerator.o
+  CXX      stencil/Stencil.o
+  CXX      log/Log.o
+  CXX      perfmon/PerfCount.o
+  CXX      perfmon/Stat.o
+  CXX      cshift/Cshift_table.o
+  CXX      serialisation/TextIO.o
+  CXX      serialisation/BinaryIO.o
+  CXX      serialisation/BaseIO.o
+  CXX      serialisation/XmlIO.o
+  CXX      serialisation/JSON_IO.o
+  CXX      parallelIO/BinaryIO.o
+  CXX      algorithms/blas/BatchedBlas.o
+  CXX      algorithms/approx/RemezGeneral.o
+  CXX      algorithms/approx/Remez.o
+  CXX      algorithms/approx/MultiShiftFunction.o
+  CXX      algorithms/approx/Zolotarev.o
+  CXX      algorithms/approx/ZMobius.o
+  CXX      communicator/Communicator_mpi3.o
+  CXX      communicator/Communicator_base.o
+  CXX      communicator/SharedMemoryMPI.o
+  CXX      communicator/SharedMemory.o
+  CXX      qcd/action/fermion/instantiation/WilsonImplF/WilsonTMFermionInstantiationWilsonImplF.o
+  CXX      qcd/action/fermion/instantiation/WilsonImplF/CompactWilsonCloverFermionInstantiationWilsonImplF.o
+  CXX      qcd/action/fermion/instantiation/WilsonImplF/CayleyFermion5DInstantiationWilsonImplF.o
+  CXX      qcd/action/fermion/instantiation/WilsonImplF/WilsonKernelsInstantiationWilsonImplF.o
+  CXX      qcd/action/fermion/instantiation/WilsonImplF/DomainWallEOFAFermionInstantiationWilsonImplF.o
+  CXX      qcd/action/fermion/instantiation/WilsonImplF/CompactWilsonCloverFermion5DInstantiationWilsonImplF.o
+  CXX      qcd/action/fermion/instantiation/WilsonImplF/ContinuedFractionFermion5DInstantiationWilsonImplF.o
+  CXX      qcd/action/fermion/instantiation/WilsonImplF/WilsonFermionInstantiationWilsonImplF.o
+  CXX      qcd/action/fermion/instantiation/WilsonImplF/PartialFractionFermion5DInstantiationWilsonImplF.o
+  CXX      qcd/action/fermion/instantiation/WilsonImplF/WilsonFermion5DInstantiationWilsonImplF.o
+  CXX      qcd/action/fermion/instantiation/WilsonImplF/MobiusEOFAFermionInstantiationWilsonImplF.o
+  CXX      qcd/action/fermion/instantiation/WilsonImplF/WilsonCloverFermionInstantiationWilsonImplF.o
+  CXX      qcd/action/fermion/instantiation/WilsonImplD/WilsonTMFermionInstantiationWilsonImplD.o
+  CXX      qcd/action/fermion/instantiation/WilsonImplD/WilsonFermion5DInstantiationWilsonImplD.o
+  CXX      qcd/action/fermion/instantiation/WilsonImplD/ContinuedFractionFermion5DInstantiationWilsonImplD.o
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionCore.h:31,
+                 from ../../Grid/Grid/qcd/action/fermion/instantiation/WilsonImplF/ContinuedFractionFermion5DInstantiationWilsonImplF.cc:29:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/ContinuedFractionFermion5D.h:89:20:   required from ‘void Grid::ContinuedFractionFermion5D<Impl>::FreePropagator(const FermionField&, FermionField&, Grid::RealD, std::vector<std::complex<double> >, std::vector<double>) [with Impl = Grid::WilsonImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU>, Grid::CoeffReal>; FermionField = Grid::Lattice<Grid::iScalar<Grid::iVector<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > >; Grid::RealD = double]’
+../../Grid/Grid/qcd/action/fermion/instantiation/WilsonImplF/ContinuedFractionFermion5DInstantiationWilsonImplF.cc:36:16:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionCore.h:31,
+                 from ../../Grid/Grid/qcd/action/fermion/instantiation/WilsonImplF/PartialFractionFermion5DInstantiationWilsonImplF.cc:29:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/PartialFractionFermion5D.h:119:20:   required from ‘void Grid::PartialFractionFermion5D<Impl>::FreePropagator(const FermionField&, FermionField&, Grid::RealD, std::vector<std::complex<double> >, std::vector<double>) [with Impl = Grid::WilsonImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU>, Grid::CoeffReal>; FermionField = Grid::Lattice<Grid::iScalar<Grid::iVector<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > >; Grid::RealD = double]’
+../../Grid/Grid/qcd/action/fermion/instantiation/WilsonImplF/PartialFractionFermion5DInstantiationWilsonImplF.cc:36:16:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionCore.h:31,
+                 from ../../Grid/Grid/qcd/action/fermion/instantiation/WilsonImplF/WilsonFermionInstantiationWilsonImplF.cc:31:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iVector<iVector<Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iVector<iVector<Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/implementation/WilsonFermionImplementation.h:149:14:   required from ‘void Grid::WilsonFermion<Impl>::Mooee(const FermionField&, FermionField&) [with Impl = Grid::WilsonImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU>, Grid::CoeffReal>; FermionField = Grid::Lattice<Grid::iScalar<Grid::iVector<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > >]’
+../../Grid/Grid/qcd/action/fermion/instantiation/WilsonImplF/WilsonFermionInstantiationWilsonImplF.cc:37:16:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionCore.h:31,
+                 from ../../Grid/Grid/qcd/action/fermion/instantiation/WilsonImplF/WilsonFermion5DInstantiationWilsonImplF.cc:31:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iVector<iVector<Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iVector<iVector<Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/implementation/WilsonFermion5DImplementation.h:513:14:   required from ‘void Grid::WilsonFermion5D<Impl>::Mooee(const FermionField&, FermionField&) [with Impl = Grid::WilsonImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU>, Grid::CoeffReal>; FermionField = Grid::Lattice<Grid::iScalar<Grid::iVector<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > >]’
+../../Grid/Grid/qcd/action/fermion/instantiation/WilsonImplF/WilsonFermion5DInstantiationWilsonImplF.cc:37:16:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionCore.h:31,
+                 from ../../Grid/Grid/qcd/action/fermion/instantiation/WilsonImplF/WilsonTMFermionInstantiationWilsonImplF.cc:28:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:123:17:   required from ‘void Grid::FermionOperator<Impl>::FreePropagator(const FermionField&, FermionField&, Grid::RealD, std::vector<std::complex<double> >, std::vector<double>) [with Impl = Grid::WilsonImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU>, Grid::CoeffReal>; FermionField = Grid::Lattice<Grid::iScalar<Grid::iVector<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > >; Grid::RealD = double]’
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:98:17:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+  CXX      qcd/action/fermion/instantiation/WilsonImplD/WilsonCloverFermionInstantiationWilsonImplD.o
+  CXX      qcd/action/fermion/instantiation/WilsonImplD/DomainWallEOFAFermionInstantiationWilsonImplD.o
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/Grid_Eigen_Dense.h:1,
+                 from ../../Grid/Grid/qcd/action/fermion/instantiation/WilsonImplF/DomainWallEOFAFermionInstantiationWilsonImplF.cc:33:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:123:17:   required from ‘void Grid::FermionOperator<Impl>::FreePropagator(const FermionField&, FermionField&, Grid::RealD, std::vector<std::complex<double> >, std::vector<double>) [with Impl = Grid::WilsonImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU>, Grid::CoeffReal>; FermionField = Grid::Lattice<Grid::iScalar<Grid::iVector<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > >; Grid::RealD = double]’
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:98:17:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionCore.h:31,
+                 from ../../Grid/Grid/qcd/action/fermion/instantiation/WilsonImplF/CayleyFermion5DInstantiationWilsonImplF.cc:31:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:123:17:   required from ‘void Grid::FermionOperator<Impl>::FreePropagator(const FermionField&, FermionField&, Grid::RealD, std::vector<std::complex<double> >, std::vector<double>) [with Impl = Grid::WilsonImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU>, Grid::CoeffReal>; FermionField = Grid::Lattice<Grid::iScalar<Grid::iVector<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > >; Grid::RealD = double]’
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:98:17:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/Grid.h:41,
+                 from ../../Grid/Grid/qcd/action/fermion/instantiation/WilsonImplF/CompactWilsonCloverFermionInstantiationWilsonImplF.cc:32:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:123:17:   required from ‘void Grid::FermionOperator<Impl>::FreePropagator(const FermionField&, FermionField&, Grid::RealD, std::vector<std::complex<double> >, std::vector<double>) [with Impl = Grid::WilsonImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU>, Grid::CoeffReal>; FermionField = Grid::Lattice<Grid::iScalar<Grid::iVector<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > >; Grid::RealD = double]’
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:98:17:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionCore.h:31,
+                 from ../../Grid/Grid/qcd/action/fermion/instantiation/WilsonImplF/WilsonKernelsInstantiationWilsonImplF.cc:32:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:123:17:   required from ‘void Grid::FermionOperator<Impl>::FreePropagator(const FermionField&, FermionField&, Grid::RealD, std::vector<std::complex<double> >, std::vector<double>) [with Impl = Grid::WilsonImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU>, Grid::CoeffReal>; FermionField = Grid::Lattice<Grid::iScalar<Grid::iVector<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > >; Grid::RealD = double]’
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:98:17:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+  CXX      qcd/action/fermion/instantiation/WilsonImplD/WilsonKernelsInstantiationWilsonImplD.o
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/Grid_Eigen_Dense.h:1,
+                 from ../../Grid/Grid/qcd/action/fermion/instantiation/WilsonImplF/MobiusEOFAFermionInstantiationWilsonImplF.cc:33:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:123:17:   required from ‘void Grid::FermionOperator<Impl>::FreePropagator(const FermionField&, FermionField&, Grid::RealD, std::vector<std::complex<double> >, std::vector<double>) [with Impl = Grid::WilsonImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU>, Grid::CoeffReal>; FermionField = Grid::Lattice<Grid::iScalar<Grid::iVector<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > >; Grid::RealD = double]’
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:98:17:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/Grid.h:41,
+                 from ../../Grid/Grid/qcd/action/fermion/instantiation/WilsonImplF/CompactWilsonCloverFermion5DInstantiationWilsonImplF.cc:33:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:123:17:   required from ‘void Grid::FermionOperator<Impl>::FreePropagator(const FermionField&, FermionField&, Grid::RealD, std::vector<std::complex<double> >, std::vector<double>) [with Impl = Grid::WilsonImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU>, Grid::CoeffReal>; FermionField = Grid::Lattice<Grid::iScalar<Grid::iVector<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > >; Grid::RealD = double]’
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:98:17:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+  CXX      qcd/action/fermion/instantiation/WilsonImplD/CayleyFermion5DInstantiationWilsonImplD.o
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/Grid.h:41,
+                 from ../../Grid/Grid/qcd/action/fermion/instantiation/WilsonImplF/WilsonCloverFermionInstantiationWilsonImplF.cc:31:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:123:17:   required from ‘void Grid::FermionOperator<Impl>::FreePropagator(const FermionField&, FermionField&, Grid::RealD, std::vector<std::complex<double> >, std::vector<double>) [with Impl = Grid::WilsonImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU>, Grid::CoeffReal>; FermionField = Grid::Lattice<Grid::iScalar<Grid::iVector<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > >; Grid::RealD = double]’
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:98:17:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+  CXX      qcd/action/fermion/instantiation/WilsonImplD/CompactWilsonCloverFermionInstantiationWilsonImplD.o
+  CXX      qcd/action/fermion/instantiation/WilsonImplD/WilsonFermionInstantiationWilsonImplD.o
+  CXX      qcd/action/fermion/instantiation/WilsonImplD/MobiusEOFAFermionInstantiationWilsonImplD.o
+  CXX      qcd/action/fermion/instantiation/WilsonImplD/PartialFractionFermion5DInstantiationWilsonImplD.o
+  CXX      qcd/action/fermion/instantiation/WilsonImplD/CompactWilsonCloverFermion5DInstantiationWilsonImplD.o
+  CXX      qcd/action/fermion/instantiation/StaggeredImplF/ImprovedStaggeredFermionInstantiationStaggeredImplF.o
+  CXX      qcd/action/fermion/instantiation/StaggeredImplF/NaiveStaggeredFermionInstantiationStaggeredImplF.o
+  CXX      qcd/action/fermion/instantiation/StaggeredImplF/StaggeredKernelsInstantiationStaggeredImplF.o
+  CXX      qcd/action/fermion/instantiation/StaggeredImplF/ImprovedStaggeredFermion5DInstantiationStaggeredImplF.o
+  CXX      qcd/action/fermion/instantiation/StaggeredImplD/ImprovedStaggeredFermion5DInstantiationStaggeredImplD.o
+  CXX      qcd/action/fermion/instantiation/StaggeredImplD/ImprovedStaggeredFermionInstantiationStaggeredImplD.o
+  CXX      qcd/action/fermion/instantiation/StaggeredImplD/NaiveStaggeredFermionInstantiationStaggeredImplD.o
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/Grid.h:41,
+                 from ../../Grid/Grid/qcd/action/fermion/instantiation/StaggeredImplF/ImprovedStaggeredFermionInstantiationStaggeredImplF.cc:29:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iScalar<iVector<Grid_simd<std::complex<float>, __vector(8) float>, 2> > > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iScalar<iVector<Grid_simd<std::complex<float>, __vector(8) float>, 2> > > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/implementation/ImprovedStaggeredFermionImplementation.h:211:14:   required from ‘void Grid::ImprovedStaggeredFermion<Impl>::Mooee(const FermionField&, FermionField&) [with Impl = Grid::StaggeredImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU> >; FermionField = Grid::Lattice<Grid::iScalar<Grid::iScalar<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2> > > >]’
+../../Grid/Grid/qcd/action/fermion/instantiation/StaggeredImplF/ImprovedStaggeredFermionInstantiationStaggeredImplF.cc:35:16:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+  CXX      qcd/action/fermion/instantiation/StaggeredImplD/StaggeredKernelsInstantiationStaggeredImplD.o
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/Grid.h:41,
+                 from ../../Grid/Grid/qcd/action/fermion/instantiation/StaggeredImplF/NaiveStaggeredFermionInstantiationStaggeredImplF.cc:29:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iScalar<iVector<Grid_simd<std::complex<float>, __vector(8) float>, 2> > > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iScalar<iVector<Grid_simd<std::complex<float>, __vector(8) float>, 2> > > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/implementation/NaiveStaggeredFermionImplementation.h:163:14:   required from ‘void Grid::NaiveStaggeredFermion<Impl>::Mooee(const FermionField&, FermionField&) [with Impl = Grid::StaggeredImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU> >; FermionField = Grid::Lattice<Grid::iScalar<Grid::iScalar<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2> > > >]’
+../../Grid/Grid/qcd/action/fermion/instantiation/StaggeredImplF/NaiveStaggeredFermionInstantiationStaggeredImplF.cc:35:16:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+  CXX      qcd/action/fermion/instantiation/ZWilsonImplD/WilsonKernelsInstantiationZWilsonImplD.o
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionCore.h:31,
+                 from ../../Grid/Grid/qcd/action/fermion/instantiation/StaggeredImplF/ImprovedStaggeredFermion5DInstantiationStaggeredImplF.cc:29:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iScalar<iVector<Grid_simd<std::complex<float>, __vector(8) float>, 2> > > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iScalar<iVector<Grid_simd<std::complex<float>, __vector(8) float>, 2> > > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/implementation/ImprovedStaggeredFermion5DImplementation.h:435:14:   required from ‘void Grid::ImprovedStaggeredFermion5D<Impl>::Mooee(const FermionField&, FermionField&) [with Impl = Grid::StaggeredImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU> >; FermionField = Grid::Lattice<Grid::iScalar<Grid::iScalar<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2> > > >]’
+../../Grid/Grid/qcd/action/fermion/instantiation/StaggeredImplF/ImprovedStaggeredFermion5DInstantiationStaggeredImplF.cc:38:16:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+  CXX      qcd/action/fermion/instantiation/ZWilsonImplD/PartialFractionFermion5DInstantiationZWilsonImplD.o
+  CXX      qcd/action/fermion/instantiation/ZWilsonImplD/MobiusEOFAFermionInstantiationZWilsonImplD.o
+  CXX      qcd/action/fermion/instantiation/ZWilsonImplD/DomainWallEOFAFermionInstantiationZWilsonImplD.o
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionCore.h:31,
+                 from ../../Grid/Grid/qcd/action/fermion/instantiation/StaggeredImplF/StaggeredKernelsInstantiationStaggeredImplF.cc:29:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:123:17:   required from ‘void Grid::FermionOperator<Impl>::FreePropagator(const FermionField&, FermionField&, Grid::RealD, std::vector<std::complex<double> >, std::vector<double>) [with Impl = Grid::StaggeredImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU> >; FermionField = Grid::Lattice<Grid::iScalar<Grid::iScalar<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2> > > >; Grid::RealD = double]’
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:98:17:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+  CXX      qcd/action/fermion/instantiation/ZWilsonImplD/WilsonFermion5DInstantiationZWilsonImplD.o
+  CXX      qcd/action/fermion/instantiation/ZWilsonImplD/CayleyFermion5DInstantiationZWilsonImplD.o
+  CXX      qcd/action/fermion/instantiation/ZWilsonImplD/ContinuedFractionFermion5DInstantiationZWilsonImplD.o
+  CXX      qcd/action/fermion/instantiation/ZWilsonImplF/WilsonKernelsInstantiationZWilsonImplF.o
+  CXX      qcd/action/fermion/instantiation/ZWilsonImplF/WilsonFermion5DInstantiationZWilsonImplF.o
+  CXX      qcd/action/fermion/instantiation/ZWilsonImplF/MobiusEOFAFermionInstantiationZWilsonImplF.o
+  CXX      qcd/action/fermion/instantiation/ZWilsonImplF/DomainWallEOFAFermionInstantiationZWilsonImplF.o
+  CXX      qcd/action/fermion/instantiation/ZWilsonImplF/ContinuedFractionFermion5DInstantiationZWilsonImplF.o
+  CXX      qcd/action/fermion/instantiation/ZWilsonImplF/CayleyFermion5DInstantiationZWilsonImplF.o
+cp version-cache Version.h
+  CXX      qcd/action/fermion/instantiation/ZWilsonImplF/PartialFractionFermion5DInstantiationZWilsonImplF.o
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionCore.h:31,
+                 from ../../Grid/Grid/qcd/action/fermion/instantiation/ZWilsonImplF/WilsonFermion5DInstantiationZWilsonImplF.cc:31:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iVector<iVector<Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iVector<iVector<Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/implementation/WilsonFermion5DImplementation.h:513:14:   required from ‘void Grid::WilsonFermion5D<Impl>::Mooee(const FermionField&, FermionField&) [with Impl = Grid::WilsonImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU>, Grid::CoeffComplex>; FermionField = Grid::Lattice<Grid::iScalar<Grid::iVector<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > >]’
+../../Grid/Grid/qcd/action/fermion/instantiation/ZWilsonImplF/WilsonFermion5DInstantiationZWilsonImplF.cc:37:16:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionCore.h:31,
+                 from ../../Grid/Grid/qcd/action/fermion/instantiation/ZWilsonImplF/ContinuedFractionFermion5DInstantiationZWilsonImplF.cc:29:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/ContinuedFractionFermion5D.h:89:20:   required from ‘void Grid::ContinuedFractionFermion5D<Impl>::FreePropagator(const FermionField&, FermionField&, Grid::RealD, std::vector<std::complex<double> >, std::vector<double>) [with Impl = Grid::WilsonImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU>, Grid::CoeffComplex>; FermionField = Grid::Lattice<Grid::iScalar<Grid::iVector<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > >; Grid::RealD = double]’
+../../Grid/Grid/qcd/action/fermion/instantiation/ZWilsonImplF/ContinuedFractionFermion5DInstantiationZWilsonImplF.cc:36:16:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionCore.h:31,
+                 from ../../Grid/Grid/qcd/action/fermion/instantiation/ZWilsonImplF/PartialFractionFermion5DInstantiationZWilsonImplF.cc:29:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/PartialFractionFermion5D.h:119:20:   required from ‘void Grid::PartialFractionFermion5D<Impl>::FreePropagator(const FermionField&, FermionField&, Grid::RealD, std::vector<std::complex<double> >, std::vector<double>) [with Impl = Grid::WilsonImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU>, Grid::CoeffComplex>; FermionField = Grid::Lattice<Grid::iScalar<Grid::iVector<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > >; Grid::RealD = double]’
+../../Grid/Grid/qcd/action/fermion/instantiation/ZWilsonImplF/PartialFractionFermion5DInstantiationZWilsonImplF.cc:36:16:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionCore.h:31,
+                 from ../../Grid/Grid/qcd/action/fermion/instantiation/ZWilsonImplF/WilsonKernelsInstantiationZWilsonImplF.cc:32:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:123:17:   required from ‘void Grid::FermionOperator<Impl>::FreePropagator(const FermionField&, FermionField&, Grid::RealD, std::vector<std::complex<double> >, std::vector<double>) [with Impl = Grid::WilsonImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU>, Grid::CoeffComplex>; FermionField = Grid::Lattice<Grid::iScalar<Grid::iVector<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > >; Grid::RealD = double]’
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:98:17:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/Grid_Eigen_Dense.h:1,
+                 from ../../Grid/Grid/qcd/action/fermion/instantiation/ZWilsonImplF/MobiusEOFAFermionInstantiationZWilsonImplF.cc:33:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:123:17:   required from ‘void Grid::FermionOperator<Impl>::FreePropagator(const FermionField&, FermionField&, Grid::RealD, std::vector<std::complex<double> >, std::vector<double>) [with Impl = Grid::WilsonImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU>, Grid::CoeffComplex>; FermionField = Grid::Lattice<Grid::iScalar<Grid::iVector<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > >; Grid::RealD = double]’
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:98:17:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/Grid_Eigen_Dense.h:1,
+                 from ../../Grid/Grid/qcd/action/fermion/instantiation/ZWilsonImplF/DomainWallEOFAFermionInstantiationZWilsonImplF.cc:33:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:123:17:   required from ‘void Grid::FermionOperator<Impl>::FreePropagator(const FermionField&, FermionField&, Grid::RealD, std::vector<std::complex<double> >, std::vector<double>) [with Impl = Grid::WilsonImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU>, Grid::CoeffComplex>; FermionField = Grid::Lattice<Grid::iScalar<Grid::iVector<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > >; Grid::RealD = double]’
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:98:17:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionCore.h:31,
+                 from ../../Grid/Grid/qcd/action/fermion/instantiation/ZWilsonImplF/CayleyFermion5DInstantiationZWilsonImplF.cc:31:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:123:17:   required from ‘void Grid::FermionOperator<Impl>::FreePropagator(const FermionField&, FermionField&, Grid::RealD, std::vector<std::complex<double> >, std::vector<double>) [with Impl = Grid::WilsonImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU>, Grid::CoeffComplex>; FermionField = Grid::Lattice<Grid::iScalar<Grid::iVector<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > >; Grid::RealD = double]’
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:98:17:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+  AR       libGrid.a
+make[2]: Leaving directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/Grid'
+make[1]: Leaving directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/Grid'
+Making all in benchmarks
+make[1]: Entering directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/benchmarks'
+  CXX      Benchmark_comms.o
+  CXX      Benchmark_comms_host_device.o
+  CXX      Benchmark_dwf.o
+  CXX      Benchmark_dwf_fp32.o
+  CXX      Benchmark_dwf_fp32_paranoid.o
+  CXX      Benchmark_dwf_sweep.o
+  CXX      Benchmark_gparity.o
+  CXX      Benchmark_halo.o
+  CXX      Benchmark_IO.o
+  CXX      Benchmark_IO_vs_dir.o
+  CXX      Benchmark_ITT.o
+  CXX      Benchmark_memory_asynch.o
+  CXX      Benchmark_memory_bandwidth.o
+  CXX      Benchmark_meson_field.o
+  CXX      Benchmark_mooee.o
+  CXX      Benchmark_prec_change.o
+  CXX      Benchmark_schur.o
+  CXX      Benchmark_staggered.o
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/Grid.h:41,
+                 from ../../Grid/benchmarks/disable_benchmarks_without_instantiations.h:1,
+                 from ../../Grid/benchmarks/Benchmark_ITT.cc:29:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:123:17:   required from ‘void Grid::FermionOperator<Impl>::FreePropagator(const FermionField&, FermionField&, Grid::RealD, std::vector<std::complex<double> >, std::vector<double>) [with Impl = Grid::StaggeredImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU> >; FermionField = Grid::Lattice<Grid::iScalar<Grid::iScalar<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2> > > >; Grid::RealD = double]’
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:98:17:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/Grid.h:41,
+                 from ../../Grid/benchmarks/disable_benchmarks_without_instantiations.h:1,
+                 from ../../Grid/benchmarks/Benchmark_halo.cc:23:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:123:17:   required from ‘void Grid::FermionOperator<Impl>::FreePropagator(const FermionField&, FermionField&, Grid::RealD, std::vector<std::complex<double> >, std::vector<double>) [with Impl = Grid::WilsonImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU>, Grid::CoeffReal>; FermionField = Grid::Lattice<Grid::iScalar<Grid::iVector<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > >; Grid::RealD = double]’
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:98:17:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+  CXX      Benchmark_staggeredF.o
+  CXX      Benchmark_su3.o
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/Grid.h:41,
+                 from ../../Grid/benchmarks/disable_benchmarks_without_instantiations.h:1,
+                 from ../../Grid/benchmarks/Benchmark_schur.cc:29:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:123:17:   required from ‘void Grid::FermionOperator<Impl>::FreePropagator(const FermionField&, FermionField&, Grid::RealD, std::vector<std::complex<double> >, std::vector<double>) [with Impl = Grid::WilsonImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU>, Grid::CoeffReal>; FermionField = Grid::Lattice<Grid::iScalar<Grid::iVector<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > >; Grid::RealD = double]’
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:98:17:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+  CXX      Benchmark_su3_gpu.o
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/Grid.h:41,
+                 from ../../Grid/benchmarks/disable_benchmarks_without_instantiations.h:1,
+                 from ../../Grid/benchmarks/Benchmark_dwf_fp32_paranoid.cc:23:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:123:17:   required from ‘void Grid::FermionOperator<Impl>::FreePropagator(const FermionField&, FermionField&, Grid::RealD, std::vector<std::complex<double> >, std::vector<double>) [with Impl = Grid::WilsonImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU>, Grid::CoeffReal>; FermionField = Grid::Lattice<Grid::iScalar<Grid::iVector<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > >; Grid::RealD = double]’
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:98:17:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/Grid.h:41,
+                 from ../../Grid/benchmarks/disable_benchmarks_without_instantiations.h:1,
+                 from ../../Grid/benchmarks/Benchmark_dwf_fp32.cc:23:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:123:17:   required from ‘void Grid::FermionOperator<Impl>::FreePropagator(const FermionField&, FermionField&, Grid::RealD, std::vector<std::complex<double> >, std::vector<double>) [with Impl = Grid::WilsonImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU>, Grid::CoeffReal>; FermionField = Grid::Lattice<Grid::iScalar<Grid::iVector<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > >; Grid::RealD = double]’
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:98:17:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+  CXX      Benchmark_usqcd.o
+  CXX      Benchmark_wilson.o
+  CXX      Benchmark_wilson_sweep.o
+  CXXLD    Benchmark_comms
+  CXXLD    Benchmark_comms_host_device
+  CXXLD    Benchmark_dwf_sweep
+  CXXLD    Benchmark_gparity
+  CXXLD    Benchmark_IO_vs_dir
+  CXXLD    Benchmark_memory_asynch
+  CXXLD    Benchmark_memory_bandwidth
+  CXXLD    Benchmark_prec_change
+  CXXLD    Benchmark_staggered
+  CXXLD    Benchmark_IO
+  CXXLD    Benchmark_schur
+  CXXLD    Benchmark_meson_field
+  CXXLD    Benchmark_mooee
+  CXXLD    Benchmark_halo
+  CXXLD    Benchmark_ITT
+  CXXLD    Benchmark_dwf
+  CXXLD    Benchmark_dwf_fp32_paranoid
+  CXXLD    Benchmark_dwf_fp32
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/Grid.h:41,
+                 from ../../Grid/benchmarks/disable_benchmarks_without_instantiations.h:1,
+                 from ../../Grid/benchmarks/Benchmark_staggeredF.cc:29:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:123:17:   required from ‘void Grid::FermionOperator<Impl>::FreePropagator(const FermionField&, FermionField&, Grid::RealD, std::vector<std::complex<double> >, std::vector<double>) [with Impl = Grid::StaggeredImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU> >; FermionField = Grid::Lattice<Grid::iScalar<Grid::iScalar<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2> > > >; Grid::RealD = double]’
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:98:17:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/Grid.h:41,
+                 from ../../Grid/benchmarks/disable_benchmarks_without_instantiations.h:1,
+                 from ../../Grid/benchmarks/Benchmark_usqcd.cc:29:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:123:17:   required from ‘void Grid::FermionOperator<Impl>::FreePropagator(const FermionField&, FermionField&, Grid::RealD, std::vector<std::complex<double> >, std::vector<double>) [with Impl = Grid::WilsonImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU>, Grid::CoeffReal>; FermionField = Grid::Lattice<Grid::iScalar<Grid::iVector<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > >; Grid::RealD = double]’
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:98:17:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+  CXXLD    Benchmark_su3_gpu
+  CXXLD    Benchmark_su3
+  CXXLD    Benchmark_staggeredF
+  CXXLD    Benchmark_wilson_sweep
+  CXXLD    Benchmark_wilson
+  CXXLD    Benchmark_usqcd
+make[1]: Leaving directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/benchmarks'
+Making all in tests
+make[1]: Entering directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/tests'
+Making all in .
+make[2]: Entering directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/tests'
+  CXX      Test_cayley_even_odd_vec.o
+  CXX      Test_compressed_lanczos_hot_start.o
+  CXX      Test_cshift.o
+  CXX      Test_dwf_dslash_repro.o
+  CXX      Test_dwf_mixedcg_prec.o
+  CXX      Test_dwf_mixedcg_prec_halfcomms.o
+  CXX      Test_gfield_shift.o
+  CXX      Test_general_stencil.o
+  CXX      Test_innerproduct_norm.o
+  CXX      Test_meson_field.o
+  CXX      Test_simd.o
+  CXX      Test_stencil.o
+In file included from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice.h:32,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/GridCore.h:59,
+                 from /projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/Grid.h:41,
+                 from ../../Grid/tests/disable_tests_without_instantiations.h:1,
+                 from ../../Grid/tests/Test_dwf_mixedcg_prec.cc:28:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h: In instantiation of ‘decltype (Grid::LatticeBinaryExpression<Grid::BinaryMul, T1, T2>(Grid::BinaryMul(), lhs, rhs)) Grid::operator*(const T1&, const T2&) [with T1 = std::complex<float>; T2 = Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > >; typename std::enable_if<((! std::is_base_of<LatticeBase, T>::value) && (! std::is_base_of<LatticeExpressionBase, T>::value)), sobj>::type* <anonymous> = 0; typename std::enable_if<(std::is_base_of<LatticeBase, _T1>::value || std::is_base_of<LatticeExpressionBase, T2>::value), T2>::type* <anonymous> = 0; decltype (LatticeBinaryExpression<BinaryMul, T1, T2>(BinaryMul(), lhs, rhs)) = LatticeBinaryExpression<BinaryMul, std::complex<float>, Lattice<iScalar<iScalar<iScalar<Grid_simd<std::complex<float>, __vector(8) float> > > > > >]’:
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:123:17:   required from ‘void Grid::FermionOperator<Impl>::FreePropagator(const FermionField&, FermionField&, Grid::RealD, std::vector<std::complex<double> >, std::vector<double>) [with Impl = Grid::WilsonImpl<Grid::Grid_simd<std::complex<float>, __vector(8) float>, Grid::FundamentalRep<2, Grid::GroupName::SU>, Grid::CoeffReal>; FermionField = Grid::Lattice<Grid::iScalar<Grid::iVector<Grid::iVector<Grid::Grid_simd<std::complex<float>, __vector(8) float>, 2>, 4> > >; Grid::RealD = double]’
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/qcd/action/fermion/FermionOperator.h:98:17:   required from here
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:16: note: the ABI of passing structure with ‘complex float’ member has changed in GCC 4.4
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      |                ^~~~~~~~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:432:15: note: in definition of macro ‘GRID_BINOP_RIGHT’
+  432 |   inline auto op(const T1 &lhs, const T2 &rhs)                          \
+      |               ^~
+/projectnb/qfe/misra/SU2_GRID_HiRep/Grid/Grid/lattice/Lattice_ET.h:478:1: note: in expansion of macro ‘GRID_DEF_BINOP’
+  478 | GRID_DEF_BINOP(operator*, BinaryMul);
+      | ^~~~~~~~~~~~~~
+  CXXLD    Test_dwf_mixedcg_prec_halfcomms
+  CXXLD    Test_innerproduct_norm
+  CXXLD    Test_cshift
+  CXXLD    Test_gfield_shift
+  CXXLD    Test_general_stencil
+  CXXLD    Test_stencil
+  CXXLD    Test_simd
+  CXXLD    Test_dwf_dslash_repro
+  CXXLD    Test_cayley_even_odd_vec
+  CXXLD    Test_dwf_mixedcg_prec
+  CXXLD    Test_meson_field
+  CXXLD    Test_compressed_lanczos_hot_start
+make[2]: Leaving directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/tests'
+Making all in core
+make[2]: Entering directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/tests/core'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/tests/core'
+Making all in forces
+make[2]: Entering directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/tests/forces'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/tests/forces'
+Making all in hmc
+make[2]: Entering directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/tests/hmc'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/tests/hmc'
+Making all in solver
+make[2]: Entering directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/tests/solver'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/tests/solver'
+Making all in debug
+make[2]: Entering directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/tests/debug'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/tests/debug'
+Making all in smearing
+make[2]: Entering directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/tests/smearing'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/tests/smearing'
+Making all in IO
+make[2]: Entering directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/tests/IO'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/tests/IO'
+Making all in lanczos
+make[2]: Entering directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/tests/lanczos'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/tests/lanczos'
+Making all in sp2n
+make[2]: Entering directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/tests/sp2n'
+make[2]: Nothing to be done for 'all'.
+make[2]: Leaving directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/tests/sp2n'
+make[1]: Leaving directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/tests'
+Making all in examples
+make[1]: Entering directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/examples'
+Making all in .
+make[2]: Entering directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/examples'
+  CXX      Example_christoph.o
+  CXX      Example_Laplacian.o
+  CXX      Example_Laplacian_smearing.o
+  CXX      Example_Laplacian_solver.o
+  CXX      Example_Mobius_spectrum.o
+  CXX      Example_plaquette.o
+  CXX      Example_wall_wall_3pt.o
+  CXX      Example_wall_wall_spectrum.o
+  CXX      socket_grid.o
+  CXX      Test_hmc_SU2_NM2.o
+  CXX      Test_hmc_SU2_NM.o
+  CXX      Test_hmc_U2.o
+  CXXLD    socket_grid
+../../Grid/examples/Test_hmc_U2.cc: In function ‘int main(int, char**)’:
+../../Grid/examples/Test_hmc_U2.cc:587:5: error: ‘Test_FundOnly_Equivalence_GridWilsonVsFundAdj’ was not declared in this scope
+  587 |     Test_FundOnly_Equivalence_GridWilsonVsFundAdj<Gimpl2>(1.0, 10);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../Grid/examples/Test_hmc_U2.cc:587:57: error: expected primary-expression before ‘>’ token
+  587 |     Test_FundOnly_Equivalence_GridWilsonVsFundAdj<Gimpl2>(1.0, 10);
+      |                                                         ^
+make[2]: *** [Makefile:611: Test_hmc_U2.o] Error 1
+make[2]: *** Waiting for unfinished jobs....
+make[2]: Leaving directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/examples'
+make[1]: *** [Makefile:633: all-recursive] Error 1
+make[1]: Leaving directory '/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/examples'
+make: *** [Makefile:528: all-recursive] Error 1

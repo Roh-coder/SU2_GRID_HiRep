@@ -1,0 +1,178 @@
+#! /bin/sh
+
+prefix=/projectnb/qfe/misra/SU2_GRID_HiRep/install-grid-Nc2-Nd4
+exec_prefix=${prefix}
+includedir=${prefix}/include
+
+usage()
+{
+  cat <<EOF
+Usage: grid-config [OPTION]
+
+Known values for OPTION are:
+
+  --prefix     show Grid installation prefix
+  --cxxflags   print pre-processor and compiler flags
+  --ldflags    print library linking flags
+  --libs       print library linking information
+  --summary    print full build summary
+  --help       display this help and exit
+  --version    output version information
+  --git        print git revision
+  --cxx        print c++ compiler (may include some flags and spaces)
+  --cxxld      print c++ linker   (may include some flags and spaces)
+
+EOF
+  
+  exit $1
+}
+
+if test $# -eq 0; then
+  usage 1
+fi
+
+cflags=false
+libs=false
+
+while test $# -gt 0; do
+  case "$1" in
+    -*=*) optarg=`echo "$1" | sed 's/[-_a-zA-Z0-9]*=//'` ;;
+    *) optarg= ;;
+  esac
+  
+  case "$1" in
+    --prefix)
+      echo $prefix
+    ;;
+    
+    --version)
+      echo 0.7.0
+      exit 0
+    ;;
+    
+    --git)
+      echo " "
+      exit 0
+    ;;
+    
+    --help)
+      usage 0
+    ;;
+    
+    --cxxflags)
+      echo -I/share/pkg.7/openmpi/3.1.4/install/include -mavx2 -mfma -mf16c -I/projectnb/qfe/misra/SU2_GRID_HiRep/opt/lime-1.3.2/include -I/share/pkg/mpfr/4.0.1//include -I/share/pkg.7/gmplib/6.2.1//include   -O3 -std=c++17 -O3 -fopenmp -I/share/pkg.7/openmpi/3.1.4/install/include/ -I/share/pkg.7/hdf5/1.12.1/install/include/  -fno-strict-aliasing -I/projectnb/qfe/misra/SU2_GRID_HiRep/install-grid-Nc2-Nd4/include
+    ;;
+    
+    --cxx)
+      echo g++ -std=c++17
+    ;;
+    
+    --cxxld)
+      echo g++ -std=c++17
+    ;;
+    
+    --ldflags)
+      echo -L/share/pkg.7/openmpi/3.1.4/install/lib   -Wl,-rpath -Wl,/share/pkg.7/openmpi/3.1.4/install/lib -Wl,--enable-new-dtags -L/projectnb/qfe/misra/SU2_GRID_HiRep/opt/lime-1.3.2/lib -L/share/pkg/mpfr/4.0.1//lib -L/share/pkg.7/gmplib/6.2.1//lib   -L/share/pkg.7/openmpi/3.1.4/install/lib -lmpi -lmpi_cxx -L/share/pkg.7/hdf5/1.12.1/install/lib -lhdf5 -lhdf5_cpp -L/projectnb/qfe/misra/SU2_GRID_HiRep/install-grid-Nc2-Nd4/lib
+    ;;
+    
+    --libs)
+      echo  -lmpi_cxx -lmpi -Wl,-rpath -Wl,/share/pkg.7/openmpi/3.1.4/install/lib -Wl,--enable-new-dtags -lz -lcrypto -llime -lfftw3f -lfftw3 -lmpfr -lgmp -lstdc++ -lm  -lz -lhdf5 -lGrid
+    ;;
+    
+    --summary)
+      echo ""
+      echo "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Summary of configuration for Grid v0.7.0
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+----- GIT VERSION -------------------------------------
+commit: 46ab323e
+branch: hirep
+date  : 2026-05-05
+----- PLATFORM ----------------------------------------
+architecture (build)        : x86_64
+os (build)                  : linux-gnu
+architecture (target)       : x86_64
+os (target)                 : linux-gnu
+compiler vendor             : gnu
+compiler version            : 13.2.0
+----- BUILD OPTIONS -----------------------------------
+Nc                          : 2
+SIMD                        : AVX2
+Threading                   : yes
+Acceleration                : none
+Unified virtual memory      : yes
+Communications type         : mpi3
+Shared memory allocator     : no
+Shared memory mmap path     : /var/lib/hugetlbfs/global/pagesize-2MB/
+Default precision           : 
+Software FP16 conversion    : yes
+RNG choice                  : sitmo
+GMP                         : yes
+LAPACK                      : no
+FFTW                        : yes
+LIME (ILDG support)         : yes
+HDF5                        : yes
+build DOXYGEN documentation : no
+Sp2n                        : no
+----- BUILD FLAGS -------------------------------------
+CXXFLAGS:
+    -I/projectnb/qfe/misra/SU2_GRID_HiRep/Grid
+    -I/share/pkg.7/openmpi/3.1.4/install/include
+    -mavx2
+    -mfma
+    -mf16c
+    -I/projectnb/qfe/misra/SU2_GRID_HiRep/opt/lime-1.3.2/include
+    -I/share/pkg/mpfr/4.0.1//include
+    -I/share/pkg.7/gmplib/6.2.1//include
+    -O3
+    -std=c++17
+    -O3
+    -fopenmp
+    -I/share/pkg.7/openmpi/3.1.4/install/include/
+    -I/share/pkg.7/hdf5/1.12.1/install/include/
+    -fno-strict-aliasing
+LDFLAGS:
+    -L/projectnb/qfe/misra/SU2_GRID_HiRep/build-Nc2-Nd4/Grid
+    -L/share/pkg.7/openmpi/3.1.4/install/lib
+    -Wl,-rpath
+    -Wl,/share/pkg.7/openmpi/3.1.4/install/lib
+    -Wl,--enable-new-dtags
+    -L/projectnb/qfe/misra/SU2_GRID_HiRep/opt/lime-1.3.2/lib
+    -L/share/pkg/mpfr/4.0.1//lib
+    -L/share/pkg.7/gmplib/6.2.1//lib
+    -L/share/pkg.7/openmpi/3.1.4/install/lib
+    -lmpi
+    -lmpi_cxx
+    -L/share/pkg.7/hdf5/1.12.1/install/lib
+    -lhdf5
+    -lhdf5_cpp
+LIBS:
+    -lmpi_cxx
+    -lmpi
+    -Wl,-rpath
+    -Wl,/share/pkg.7/openmpi/3.1.4/install/lib
+    -Wl,--enable-new-dtags
+    -lz
+    -lcrypto
+    -llime
+    -lfftw3f
+    -lfftw3
+    -lmpfr
+    -lgmp
+    -lstdc++
+    -lm
+    -lz
+    -lhdf5
+-------------------------------------------------------"
+      echo ""
+    ;;
+    
+    *)
+      usage
+      exit 1
+    ;;
+  esac
+  shift
+done
+
+exit 0
